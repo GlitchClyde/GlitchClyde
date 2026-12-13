@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Clyde Justine Nate. Data analyst and cybersecurity professional, open to remote work." width="100%">
+  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/banner.svg" alt="Clyde Justine Nate. Data Analyst and Cybersecurity. Open to work from January 2027, remote or Metro Manila." width="100%">
 </p>
 
 <p align="center">
@@ -9,22 +9,22 @@
 </p>
 
 <p align="center">
-  <img src="assets/skills.svg" alt="Skills: Python, SQL, Data Analytics, Predictive Modeling, Cybersecurity, RBAC, Edge AI, TypeScript, JavaScript, Java, C++, HTML/CSS, Git, Figma, Canva, UI/UX, Public Speaking" width="100%">
+  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/skills.svg" alt="Skills: Python, SQL, Data Analytics, Predictive Modeling, Cybersecurity, RBAC, Edge AI, TypeScript, JavaScript, Java, C++, HTML/CSS, Git, Figma, Canva, UI/UX, Public Speaking" width="100%">
 </p>
 
 ## About
 
-I'm an IT professional and educator moving into data analytics and cybersecurity. I'm finishing an MS in Information Systems at UP Open University, with a focus on Information Security, Enterprise Architecture, and Predictive Modeling. My BS in Computer Science (Bicol University) was Cum Laude, GWA 1.69.
+IT professional and educator moving into data analytics and cybersecurity. I am completing an MS in Information Systems at UP Open University, focused on Information Security, Enterprise Architecture, and Predictive Modeling. BS in Computer Science, Cum Laude (GWA 1.69), from Bicol University.
 
 - Managed role-based access control and monitored authentication logs at Bicol University College of Science
 - Ran SQL database maintenance, record audits, and data reconciliation across institutional records
 - Built Random Forest and K-NN models, including a van schedule predictor for Legazpi to Sorsogon
-- Top 5 Finalist, 1st Naga City Mayoral Hackathon, with the BAHA flood-risk predictor
+- Top 5 Finalist, 1st Naga City Mayoral Hackathon (BAHA flood-risk prediction)
 - Champion, Idea Pitch Competition, BAYAN BoluntirMISMO National Summit 2026
-- Looking for a Data Analyst or Cybersecurity role. Remote is my first choice, and I'm also open to Metro Manila. Available January 2027.
+- Seeking a Data Analyst or Cybersecurity role, remote or in Metro Manila. Available January 2027.
 
 <p align="center">
-  <img src="assets/stats.svg" alt="300+ students taught, 10+ talks and workshops, 200+ publication materials designed, 3000+ people reached" width="100%">
+  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/stats.svg" alt="300+ students taught, 10+ talks and workshops, 200+ publication materials designed, 3000+ people reached" width="100%">
 </p>
 
 ## Graduate studies
@@ -33,23 +33,23 @@ I'm an IT professional and educator moving into data analytics and cybersecurity
 |---|---|
 | Information Security | Gmail auditing in AudiTech. RBAC and log monitoring at Bicol University. |
 | Predictive Modeling | BAHA flood-risk system. Random Forest and K-NN van schedule model. |
-| Enterprise Architecture | Ain.dex, an analytical engine paired with an adversarial verification layer. |
+| Enterprise Architecture | Ain.dex: an analytical engine paired with an adversarial verification layer. |
 
 ## Projects
 
-| Project | What it does | Stack |
+| Project | Description | Stack |
 |---|---|---|
 | [BAHA](https://baha-tgc.online/) | Flood-risk prediction for Naga City. Top 5, Environment category. Built with team The Gastos Committee. | Python, Predictive Modeling |
 | [AudiTech](https://github.com/GlitchClyde/AudiTech) | Catalogues, categorizes, and audits Google Mail. | TypeScript |
-| [Ain.dex](https://github.com/GlitchClyde/ain-dex) | Splits an analytical engine (Ain) from an adversarial verification layer (Dex). | Python |
-| [Project AWARE](https://github.com/GlitchClyde/AwareAWARE) | Assistive app concept for the visually impaired, using object recognition and depth estimation. Built at VIVES University, Belgium. | Kotlin, Edge AI |
+| [Ain.dex](https://github.com/GlitchClyde/ain-dex) | Separates an analytical engine (Ain) from an adversarial verification layer (Dex). | Python |
+| [Project AWARE](https://github.com/GlitchClyde/AwareAWARE) | Assistive app concept for the visually impaired using object recognition and depth estimation. Built at VIVES University, Belgium. | Kotlin, Edge AI |
 | [CODEX](https://github.com/GlitchClyde/codex) | Local-first tool for deduplicating and organizing photo and media libraries. | TypeScript, Vite |
-| [Archive Word Games](https://github.com/GlitchClyde/archivewordgames) | Wordle, Hangman, Anagram, and Word Search with a 354,000+ word dictionary, tested with headless Chromium. | JavaScript, HTML, CSS |
+| [Archive Word Games](https://github.com/GlitchClyde/archivewordgames) | Four word games with a 354,000+ word dictionary, tested with headless Chromium. | JavaScript, HTML, CSS |
 | WAVES | Mobile app concept for ocean crisis management. Champion, Idea Pitch Competition. | UI/UX, Mobile |
 
 ## Experience
 
-| Role | Where | When |
+| Role | Organization | Period |
 |---|---|---|
 | IT Instructor (part-time) | STI College Naga | Aug 2026 to Dec 2026 |
 | Professional Lecturer | Bicol University College of Science | Jan 2026 to May 2026 |
@@ -71,7 +71,15 @@ I'm an IT professional and educator moving into data analytics and cybersecurity
 
 ## Certifications
 
-Google AI Professional (Sep 2026) · Google Cybersecurity Professional (Aug 2026) · Google Data Analytics Professional (Jun 2026) · DataCamp AI Fundamentals and Data Literacy (Nov 2025) · Cisco Introduction to Cybersecurity (Oct 2025) · Civil Service Professional (May 2025) · EF SET English C2 Proficient (Sep 2024) · DOST-JLSS Merit Scholar (2023)
+| Certification | Issuer | Date |
+|---|---|---|
+| Google AI Professional | Google | Sep 2026 |
+| Google Cybersecurity Professional | Google | Aug 2026 |
+| Google Data Analytics Professional | Google | Jun 2026 |
+| AI Fundamentals and Data Literacy | DataCamp | Nov 2025 |
+| Introduction to Cybersecurity | Cisco | Oct 2025 |
+| Civil Service Professional | Civil Service Commission | May 2025 |
+| English C2 Proficient (71/100) | EF SET | Sep 2024 |
 
 <details>
 <summary><b>Talks and workshops</b></summary>
@@ -105,5 +113,5 @@ Presentation and publication design in Figma, Canva, and Adobe Photoshop. More o
 </details>
 
 <p align="center">
-  <sub>Naga City, Philippines. Open to remote roles first, Metro Manila second.</sub>
+  <sub>Naga City, Philippines. Open to remote and Metro Manila roles.</sub>
 </p>
