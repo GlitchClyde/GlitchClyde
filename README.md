@@ -9,43 +9,48 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/skills.svg" alt="Skills: Python, SQL, Data Analytics, Predictive Modeling, Cybersecurity, RBAC, Edge AI, TypeScript, JavaScript, Java, C++, HTML/CSS, Git, Figma, Canva, UI/UX, Public Speaking" width="100%">
+  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/skills.svg" alt="Skills: Python, SQL, Data Analytics, Predictive Modeling, Cybersecurity, RBAC, Edge AI, TypeScript, JavaScript, Java, C++, HTML/CSS, Git, Figma, Canva, Publication Design, UI/UX, Public Speaking" width="100%">
 </p>
 
 ## About
 
-IT professional and educator moving into data analytics and cybersecurity. I am completing an MS in Information Systems at UP Open University, focused on Information Security, Enterprise Architecture, and Predictive Modeling. BS in Computer Science, Cum Laude (GWA 1.69), from Bicol University.
+IT professional and educator building a career in **data analytics and cybersecurity**. I am completing an **MS in Information Systems at UP Open University**, focused on Information Security, Enterprise Architecture, and Predictive Modeling. I hold a **BS in Computer Science, Cum Laude (GWA 1.69)** from Bicol University, and I completed **Harvard's CS50 Introduction to Cybersecurity** in 2026.
 
-- Managed role-based access control and monitored authentication logs at Bicol University College of Science
-- Ran SQL database maintenance, record audits, and data reconciliation across institutional records
-- Built Random Forest and K-NN models, including a van schedule predictor for Legazpi to Sorsogon
-- Top 5 Finalist, 1st Naga City Mayoral Hackathon (BAHA flood-risk prediction)
-- Champion, Idea Pitch Competition, BAYAN BoluntirMISMO National Summit 2026
-- Seeking a Data Analyst or Cybersecurity role, remote or in Metro Manila. Available January 2027.
+**Seeking:** Data Analyst or Cybersecurity roles, **remote or Metro Manila**. **Available:** January 2027.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/stats.svg" alt="300+ students taught, 10+ talks and workshops, 200+ publication materials designed, 3000+ people reached" width="100%">
 </p>
 
+## What I bring
+
+| Strength | Evidence |
+|---|---|
+| **Access control and security monitoring** | Managed role-based access control and monitored authentication logs at Bicol University College of Science. Completed Google Cybersecurity, Cisco, and Harvard CS50 Cybersecurity. |
+| **Data and SQL** | Ran SQL database maintenance, record audits, and data reconciliation across institutional records. Google Data Analytics certified. |
+| **Predictive modeling** | Built **Random Forest and K-NN** models, including a Legazpi to Sorsogon van schedule predictor, and the **BAHA flood-risk system** (Top 5, Naga City Mayoral Hackathon). |
+| **Communication and teaching** | Taught **300+ students** and delivered **10+ talks** on AI, privacy, and technology careers. |
+| **Design and publication materials** | Designed **200+ publication materials** in Canva, Figma, and Photoshop. I am working toward joining the **Canva Ambassador (Canvassador)** community. |
+
 ## Graduate studies
 
 | Focus area | Where it shows up in my work |
 |---|---|
-| Information Security | Gmail auditing in AudiTech. RBAC and log monitoring at Bicol University. |
-| Predictive Modeling | BAHA flood-risk system. Random Forest and K-NN van schedule model. |
-| Enterprise Architecture | Ain.dex: an analytical engine paired with an adversarial verification layer. |
+| **Information Security** | Gmail auditing in AudiTech. RBAC and log monitoring at Bicol University. |
+| **Predictive Modeling** | BAHA flood-risk system. Random Forest and K-NN van schedule model. |
+| **Enterprise Architecture** | Ain.dex: an analytical engine paired with an adversarial verification layer. |
 
 ## Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| [BAHA](https://baha-tgc.online/) | Flood-risk prediction for Naga City. Top 5, Environment category. Built with team The Gastos Committee. | Python, Predictive Modeling |
-| [AudiTech](https://github.com/GlitchClyde/AudiTech) | Catalogues, categorizes, and audits Google Mail. | TypeScript |
-| [Ain.dex](https://github.com/GlitchClyde/ain-dex) | Separates an analytical engine (Ain) from an adversarial verification layer (Dex). | Python |
-| [Project AWARE](https://github.com/GlitchClyde/AwareAWARE) | Assistive app concept for the visually impaired using object recognition and depth estimation. Built at VIVES University, Belgium. | Kotlin, Edge AI |
-| [CODEX](https://github.com/GlitchClyde/codex) | Local-first tool for deduplicating and organizing photo and media libraries. | TypeScript, Vite |
-| [Archive Word Games](https://github.com/GlitchClyde/archivewordgames) | Four word games with a 354,000+ word dictionary, tested with headless Chromium. | JavaScript, HTML, CSS |
-| WAVES | Mobile app concept for ocean crisis management. Champion, Idea Pitch Competition. | UI/UX, Mobile |
+| [**BAHA**](https://baha-tgc.online/) | Flood-risk prediction for Naga City. **Top 5 Finalist**, Environment category. Built with team The Gastos Committee. | Python, Predictive Modeling |
+| [**AudiTech**](https://github.com/GlitchClyde/AudiTech) | Catalogues, categorizes, and audits Google Mail. | TypeScript |
+| [**Ain.dex**](https://github.com/GlitchClyde/ain-dex) | Separates an analytical engine (Ain) from an adversarial verification layer (Dex). | Python |
+| [**Project AWARE**](https://github.com/GlitchClyde/AwareAWARE) | Assistive app concept for the visually impaired using object recognition and depth estimation. Built at VIVES University, Belgium. | Kotlin, Edge AI |
+| [**CODEX**](https://github.com/GlitchClyde/codex) | Local-first tool for deduplicating and organizing photo and media libraries. | TypeScript, Vite |
+| [**Archive Word Games**](https://github.com/GlitchClyde/archivewordgames) | Four word games with a 354,000+ word dictionary, tested with headless Chromium. | JavaScript, HTML, CSS |
+| **WAVES** | Mobile app concept for ocean crisis management. **Champion**, Idea Pitch Competition. | UI/UX, Mobile |
 
 ## Experience
 
@@ -73,9 +78,10 @@ IT professional and educator moving into data analytics and cybersecurity. I am 
 
 | Certification | Issuer | Date |
 |---|---|---|
-| Google AI Professional | Google | Sep 2026 |
-| Google Cybersecurity Professional | Google | Aug 2026 |
-| Google Data Analytics Professional | Google | Jun 2026 |
+| [**CS50's Introduction to Cybersecurity**](https://cs50.harvard.edu/certificates/035c10ed-3a6d-497e-9de9-0b1e884a9727) | Harvard University (CS50) | 2026 |
+| **Google AI Professional** | Google | Sep 2026 |
+| **Google Cybersecurity Professional** | Google | Aug 2026 |
+| **Google Data Analytics Professional** | Google | Jun 2026 |
 | AI Fundamentals and Data Literacy | DataCamp | Nov 2025 |
 | Introduction to Cybersecurity | Cisco | Oct 2025 |
 | Civil Service Professional | Civil Service Commission | May 2025 |
@@ -100,11 +106,11 @@ IT professional and educator moving into data analytics and cybersecurity. I am 
 </details>
 
 <details>
-<summary><b>Design work</b></summary>
+<summary><b>Design and publication work</b></summary>
 
 <br>
 
-Presentation and publication design in Figma, Canva, and Adobe Photoshop. More on the [portfolio](https://clydesarchive.framer.website/#designs).
+**200+ publication materials** across campus tech events, workshops, and hackathons, plus client work with Lamina Studios. Tools: Canva, Figma, Adobe Photoshop. More on the [portfolio](https://clydesarchive.framer.website/#designs).
 
 - [What's Next?](https://www.canva.com/design/DAHJyzzDcHk/p3K8sRSAu2zUVR7j8kzoGw/view)
 - [Preventing Privacy Traps](https://www.canva.com/design/DAHCUKbX-iU/-My8obR9Jlp2n8u_TshPMw/view)
