@@ -1,15 +1,16 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/banner.svg" alt="Clyde Justine Nate, Data Analyst and Cybersecurity. Available January 2027, remote or Metro Manila. Harvard CS50 Cybersecurity, Google Cybersecurity and Data Analytics certificates, Top 5 Finalist at the Naga City Mayoral Hackathon, BS Computer Science Cum Laude." width="100%">
+  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/banner.svg" alt="Clyde Justine Nate, Data Analyst and Cybersecurity. Available January 2027, remote or Metro Manila. Also open to commissions and consultations in research and code structure. Harvard CS50 Cybersecurity, Google Cybersecurity and Data Analytics certificates, Top 5 Finalist at the Naga City Mayoral Hackathon, BS Computer Science Cum Laude." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/clydejustinenate"><img src="https://img.shields.io/badge/LinkedIn-0D1B4C?style=for-the-badge&logo=linkedin&logoColor=F2C94C" alt="LinkedIn"></a>
-  <a href="mailto:clydeernate@gmail.com"><img src="https://img.shields.io/badge/Email-0D1B4C?style=for-the-badge&logo=gmail&logoColor=F2C94C" alt="Email"></a>
-  <a href="https://clydesarchive.framer.website"><img src="https://img.shields.io/badge/Portfolio-0D1B4C?style=for-the-badge&logo=framer&logoColor=F2C94C" alt="Portfolio"></a>
-  <a href="https://cs50.harvard.edu/certificates/035c10ed-3a6d-497e-9de9-0b1e884a9727"><img src="https://img.shields.io/badge/CS50%20Certificate-0D1B4C?style=for-the-badge&labelColor=0D1B4C&color=0D1B4C" alt="Harvard CS50 Cybersecurity certificate"></a>
+  <a href="https://linkedin.com/in/clydejustinenate"><img src="https://img.shields.io/badge/LinkedIn-141E30?style=for-the-badge&logo=linkedin&logoColor=C5A059" alt="LinkedIn"></a>
+  <a href="mailto:clydeernate@gmail.com"><img src="https://img.shields.io/badge/Email-141E30?style=for-the-badge&logo=gmail&logoColor=C5A059" alt="Email"></a>
+  <a href="https://clydesarchive.framer.website"><img src="https://img.shields.io/badge/Portfolio-141E30?style=for-the-badge&logo=framer&logoColor=C5A059" alt="Portfolio"></a>
 </p>
 
 > **Open to Data Analyst and Cybersecurity roles from January 2027, remote or Metro Manila.** I am finishing part-time teaching at STI College Naga in December 2026.
+>
+> **Also open to commissions and consultations** in research and in code structure. [Email me](mailto:clydeernate@gmail.com?subject=Commission%20or%20consultation).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/stats.svg" alt="300+ students taught, 10+ talks and workshops, 200+ publication materials designed, 3000+ people reached" width="100%">
@@ -68,6 +69,15 @@ I work where **data, security, and systems** meet. I managed access control and 
 
 Also: **WAVES**, a mobile app concept for ocean crisis management. **Champion**, Idea Pitch Competition, BAYAN BoluntirMISMO National Summit (Jan 2026).
 
+## Commissions and consultations
+
+I take on short engagements alongside full-time work.
+
+- **Research:** scoping questions, reviewing methods and data, and structuring findings
+- **Code structure:** reviewing and planning the overall structure of a codebase, from folder layout and module boundaries to data flow
+
+[Send a brief by email](mailto:clydeernate@gmail.com?subject=Commission%20or%20consultation) with what you are working on and your timeline.
+
 ## Experience
 
 **IT Specialist**, Bicol University College of Science &nbsp;<sub>Aug 2025 to Mar 2026</sub>
@@ -100,17 +110,17 @@ Also: **WAVES**, a mobile app concept for ocean crisis management. **Champion**,
 
 **Certifications**
 - [**CS50's Introduction to Cybersecurity**](https://cs50.harvard.edu/certificates/035c10ed-3a6d-497e-9de9-0b1e884a9727), Harvard University (2026)
-- **Google AI Professional** (Sep 2026), **Google Cybersecurity Professional** (Aug 2026), **Google Data Analytics Professional** (Jun 2026)
+- [**Google AI Professional**](https://www.linkedin.com/in/clydejustinenate/details/certifications/) (Sep 2026), [**Google Cybersecurity Professional**](https://www.linkedin.com/in/clydejustinenate/details/certifications/) (Aug 2026), [**Google Data Analytics Professional**](https://www.linkedin.com/in/clydejustinenate/details/certifications/) (Jun 2026)
 
 <details>
 <summary><b>More certifications</b></summary>
 
 <br>
 
-- AI Fundamentals and Data Literacy, DataCamp (Nov 2025)
-- Introduction to Cybersecurity, Cisco (Oct 2025)
-- Civil Service Professional, Civil Service Commission (May 2025)
-- English C2 Proficient (71/100), EF SET (Sep 2024)
+- [AI Fundamentals and Data Literacy](https://www.linkedin.com/in/clydejustinenate/details/certifications/), DataCamp (Nov 2025)
+- [Introduction to Cybersecurity](https://www.linkedin.com/in/clydejustinenate/details/certifications/), Cisco (Oct 2025)
+- [Civil Service Professional](https://www.linkedin.com/in/clydejustinenate/details/certifications/), Civil Service Commission (May 2025)
+- [English C2 Proficient (71/100)](https://www.linkedin.com/in/clydejustinenate/details/certifications/), EF SET (Sep 2024)
 
 </details>
 
@@ -146,5 +156,5 @@ Also: **WAVES**, a mobile app concept for ocean crisis management. **Champion**,
 </details>
 
 <p align="center">
-  <sub>Naga City, Philippines. Open to remote and Metro Manila roles from January 2027.</sub>
+  <sub>Naga City, Philippines. Open to remote and Metro Manila roles from January 2027, and to commissions and consultations.</sub>
 </p>
