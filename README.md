@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/banner.svg" alt="Clyde Justine Nate — Data Analyst and Cybersecurity" width="100%">
+  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/banner-curtain.svg" alt="Clyde Justine Nate — Data Analyst and Cybersecurity" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/clydejustinenate"><img src="https://img.shields.io/badge/LinkedIn-112250?style=for-the-badge&logo=linkedin&logoColor=E7E2CE" alt="LinkedIn"></a>
-  <a href="mailto:clydeernate@gmail.com"><img src="https://img.shields.io/badge/Email-112250?style=for-the-badge&logo=gmail&logoColor=E7E2CE" alt="Email"></a>
-  <a href="https://clydesarchive.framer.website"><img src="https://img.shields.io/badge/Portfolio-112250?style=for-the-badge&logo=framer&logoColor=E7E2CE" alt="Portfolio"></a>
-  <a href="https://github.com/GlitchClyde/GlitchClyde/blob/main/docs/Clyde_Nate_Resume.pdf"><img src="https://img.shields.io/badge/Resume-112250?style=for-the-badge" alt="Resume (PDF)"></a>
-  <a href="https://github.com/GlitchClyde/GlitchClyde/blob/main/docs/Clyde_Nate_CV.pdf"><img src="https://img.shields.io/badge/Full%20CV-112250?style=for-the-badge" alt="Full CV (PDF)"></a>
+  <a href="https://linkedin.com/in/clydejustinenate"><img src="https://img.shields.io/badge/LinkedIn-3A060C?style=for-the-badge&logo=linkedin&logoColor=E3C58F" alt="LinkedIn"></a>
+  <a href="mailto:clydeernate@gmail.com"><img src="https://img.shields.io/badge/Email-3A060C?style=for-the-badge&logo=gmail&logoColor=E3C58F" alt="Email"></a>
+  <a href="https://clydesarchive.framer.website"><img src="https://img.shields.io/badge/Portfolio-3A060C?style=for-the-badge&logo=framer&logoColor=E3C58F" alt="Portfolio"></a>
+  <a href="https://github.com/GlitchClyde/GlitchClyde/blob/main/docs/Clyde_Nate_Resume.pdf"><img src="https://img.shields.io/badge/Resume-3A060C?style=for-the-badge" alt="Resume (PDF)"></a>
+  <a href="https://github.com/GlitchClyde/GlitchClyde/blob/main/docs/Clyde_Nate_CV.pdf"><img src="https://img.shields.io/badge/Full%20CV-3A060C?style=for-the-badge" alt="Full CV (PDF)"></a>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 ## Skills
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/skills.svg" alt="Data and analytics: Python, SQL, Excel, Business Intelligence, Predictive Modeling, Random Forest, K-NN, Machine Learning, Data Reconciliation, Record Audits. Security and systems: RBAC, Authentication Log Monitoring, Access Policy Enforcement, Backup and Disaster Recovery, Google Workspace Administration, Learning Management Systems, Virtualization. Build and design: TypeScript, JavaScript, Java, C++, HTML/CSS, Git, Edge AI, Figma, Canva, UI/UX, Public Speaking, Mentorship." width="100%">
+  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/skills-curtain.svg" alt="Data: Python, SQL, Excel, Business Intelligence, Predictive Modeling. Security: RBAC, Log Monitoring, Access Policy, Backup and Recovery. Build: TypeScript, JavaScript, Java, C++, Git, Figma." width="100%">
 </p>
 
 ## Selected Work
