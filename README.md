@@ -6,8 +6,8 @@
   <a href="https://www.linkedin.com/in/clydejustinenate"><img src="./assets/btn-linkedin.svg" alt="LinkedIn"></a>
   <a href="mailto:clydeernate@gmail.com"><img src="./assets/btn-email.svg" alt="Email"></a>
   <a href="https://clydesarchive.framer.website"><img src="./assets/btn-portfolio.svg" alt="Portfolio"></a>
-  <a href="./assets/Clyde_Nate_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume (PDF)"></a>
-  <a href="./assets/Clyde_Nate_CV.pdf"><img src="./assets/btn-cv.svg" alt="Full CV (PDF)"></a>
+  <a href="./assets/Clyde_Nate_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume"></a>
+  <a href="./assets/Clyde_Nate_CV.pdf"><img src="./assets/btn-cv.svg" alt="Curriculum Vitae"></a>
 </p>
 
 <p align="center">
