@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/banner-curtain.svg" alt="Clyde Justine Nate — Data Analyst and Cybersecurity" width="100%">
+  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/banner-curtain.svg" alt="Clyde Justine Nate, Data Analyst and Cybersecurity. BS Computer Science, Cum Laude, Bicol University. MS Information Systems candidate, UP Open University. Certificates: Harvard CS50 Cybersecurity, Google Cybersecurity, Google Data Analytics. Available January 2027, remote or Metro Manila." width="100%">
 </p>
 
 <p align="center">
