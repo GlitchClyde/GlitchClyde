@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/clydejustinenate"><img src="https://img.shields.io/badge/LinkedIn-3A060C?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:clydeernate@gmail.com"><img src="https://img.shields.io/badge/Email-3A060C?style=for-the-badge" alt="Email"></a>
-  <a href="https://clydesarchive.framer.website"><img src="https://img.shields.io/badge/Portfolio-3A060C?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://github.com/GlitchClyde/GlitchClyde/blob/main/assets/Clyde_Nate_Resume.pdf"><img src="https://img.shields.io/badge/Resume-3A060C?style=for-the-badge" alt="Resume (PDF)"></a>
-  <a href="https://github.com/GlitchClyde/GlitchClyde/blob/main/assets/Clyde_Nate_CV.pdf"><img src="https://img.shields.io/badge/Full%20CV-3A060C?style=for-the-badge" alt="Full CV (PDF)"></a>
+  <a href="https://www.linkedin.com/in/clydejustinenate"><img src="./assets/btn-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:clydeernate@gmail.com"><img src="./assets/btn-email.svg" alt="Email"></a>
+  <a href="https://clydesarchive.framer.website"><img src="./assets/btn-portfolio.svg" alt="Portfolio"></a>
+  <a href="./assets/Clyde_Nate_Resume.pdf"><img src="./assets/btn-resume.svg" alt="Resume (PDF)"></a>
+  <a href="./assets/Clyde_Nate_CV.pdf"><img src="./assets/btn-cv.svg" alt="Full CV (PDF)"></a>
 </p>
 
 <p align="center">
