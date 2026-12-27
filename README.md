@@ -12,10 +12,8 @@
 
 <p align="center">
   I build at the intersection of <strong>data, security, and systems</strong>, and I teach and speak on AI Ethics, Privacy, and tech careers.<br>
-  Open to <a href="mailto:clydeernate@gmail.com?subject=Research%20or%20code%20consultation">research and code-structure consultations</a>.
+  Open to research and code-structure consultations and collaborations</a>.
 </p>
-
-## Skills
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/skills-curtain.svg" alt="Data: Python, SQL, Excel, Business Intelligence, Predictive Modeling. Security: RBAC, Log Monitoring, Access Policy, Backup and Recovery. Build: TypeScript, JavaScript, Java, C++, Git, Figma." width="100%">
