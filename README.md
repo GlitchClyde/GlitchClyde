@@ -25,7 +25,7 @@ I work where **data, security, and systems** meet, and I teach and speak on AI, 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [**BAHA**](https://baha-tgc.online/) | Flood-risk prediction for Naga City. Top 5, Naga City Mayoral Hackathon | Web, predictive modeling |
-| **Van Schedule Model** | Legazpi to Sorsogon schedule forecasts from GPS data (co-developed) | Random Forest, K-NN |
+| **VanGuard** | Legazpi to Sorsogon schedule forecasts from GPS data (co-developed) | Random Forest, K-NN |
 | [**AudiTech**](https://github.com/GlitchClyde/AudiTech) | Catalogues and audits Google Mail | TypeScript |
 | [**Ain.dex**](https://github.com/GlitchClyde/ain-dex) | Analytical engine with an adversarial verification layer | Python |
 | [**Project AWARE**](https://github.com/GlitchClyde/AwareAWARE) | Assistive app concept for the visually impaired (VIVES University) | Kotlin, Edge AI |
@@ -33,15 +33,15 @@ I work where **data, security, and systems** meet, and I teach and speak on AI, 
 
 **Also:** [Archive Word Games](https://github.com/GlitchClyde/archivewordgames) and **WAVES**, Champion at the BAYAN BoluntirMISMO pitch competition (2026).
 
-## Experience
+## Professional Experience
 
 - **IT Instructor (part-time)**, STI College Naga (Aug to Dec 2026): 100+ students, 90% satisfaction
 - **Professional Lecturer**, Bicol University (Jan to May 2026): 100+ students, rated above 4.50/5.00
 - **IT Specialist**, Bicol University (Aug 2025 to Mar 2026): access control, log monitoring, SQL audits, backup and recovery
 - **Design:** UI/UX intern at Lamina Studios and graphic designer for GDG Bicol University (2023 to 2025), with 200+ [publication materials](https://clydesarchive.framer.website/#designs)
 
-## Education and certifications
+## Education and Certifications
 
 - **MS Information Systems**, UP Open University (expected 2028): Information Security, Enterprise Architecture, Predictive Modeling
 - **BS Computer Science, Cum Laude**, Bicol University (2025), DOST-JLSS Scholar
-- **Certifications:** [CS50 Cybersecurity](https://cs50.harvard.edu/certificates/035c10ed-3a6d-497e-9de9-0b1e884a9727) (Harvard), Google [AI](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [Cybersecurity](https://www.linkedin.com/in/clydejustinenate/details/certifications/) and [Data Analytics](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [Civil Service Professional](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [more](https://www.linkedin.com/in/clydejustinenate/details/certifications/)
+- **Certifications:** [CS50 Cybersecurity](https://cs50.harvard.edu/certificates/035c10ed-3a6d-497e-9de9-0b1e884a9727) (Harvard), [Google AI](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [Cybersecurity](https://www.linkedin.com/in/clydejustinenate/details/certifications/) and [Data Analytics](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [Civil Service Professional](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [more](https://www.linkedin.com/in/clydejustinenate/details/certifications/)
