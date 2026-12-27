@@ -14,10 +14,6 @@ I work where **data, security, and systems** meet, and I teach and speak on AI, 
 
 > **Open to Data Analyst and Cybersecurity roles from January 2027** (remote or Metro Manila), plus short [commissions and consultations](mailto:clydeernate@gmail.com?subject=Commission%20or%20consultation) in research and code structure.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/GlitchClyde/GlitchClyde/main/assets/stats.svg" alt="300+ students taught, 10+ talks and workshops, 200+ publication materials designed, 3000+ people reached" width="100%">
-</p>
-
 ## Skills
 
 <p align="center">
@@ -29,52 +25,23 @@ I work where **data, security, and systems** meet, and I teach and speak on AI, 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [**BAHA**](https://baha-tgc.online/) | Flood-risk prediction for Naga City. Top 5, Naga City Mayoral Hackathon | Web, predictive modeling |
-| **Van Schedule Model** | Forecasts Legazpi to Sorsogon van schedules from GPS data (co-developed) | Random Forest, K-NN |
+| **Van Schedule Model** | Legazpi to Sorsogon schedule forecasts from GPS data (co-developed) | Random Forest, K-NN |
 | [**AudiTech**](https://github.com/GlitchClyde/AudiTech) | Catalogues and audits Google Mail | TypeScript |
 | [**Ain.dex**](https://github.com/GlitchClyde/ain-dex) | Analytical engine with an adversarial verification layer | Python |
 | [**Project AWARE**](https://github.com/GlitchClyde/AwareAWARE) | Assistive app concept for the visually impaired (VIVES University) | Kotlin, Edge AI |
 | [**CODEX**](https://github.com/GlitchClyde/codex) | Local-first photo and media deduplication | TypeScript, Vite |
 
-**Also:** [Archive Word Games](https://github.com/GlitchClyde/archivewordgames), and **WAVES**, an ocean crisis app concept that won **Champion** at the BAYAN BoluntirMISMO Summit pitch competition (2026).
+**Also:** [Archive Word Games](https://github.com/GlitchClyde/archivewordgames) and **WAVES**, Champion at the BAYAN BoluntirMISMO pitch competition (2026).
 
 ## Experience
 
-| Role | Highlights |
-| --- | --- |
-| **IT Instructor (part-time)**, STI College Naga<br><sub>Aug to Dec 2026</sub> | Five programming and game development sections, 100+ students, 90% satisfaction |
-| **Professional Lecturer**, Bicol University<br><sub>Jan to May 2026</sub> | 100+ students, faculty evaluation above 4.50/5.00 |
-| **IT Specialist**, Bicol University<br><sub>Aug 2025 to Mar 2026</sub> | Role-based access control, authentication log monitoring, SQL audits, backup and recovery |
-| **UI/UX Designer Intern**, Lamina Studios<br><sub>2023 and 2024</sub> | 20+ Figma wireframes and prototypes |
-| **Graphic Designer**, Google Developer Groups BU<br><sub>2023 to 2025</sub> | 20+ event materials and consistent branding |
+- **IT Instructor (part-time)**, STI College Naga (Aug to Dec 2026): 100+ students, 90% satisfaction
+- **Professional Lecturer**, Bicol University (Jan to May 2026): 100+ students, rated above 4.50/5.00
+- **IT Specialist**, Bicol University (Aug 2025 to Mar 2026): access control, log monitoring, SQL audits, backup and recovery
+- **Design:** UI/UX intern at Lamina Studios and graphic designer for GDG Bicol University (2023 to 2025), with 200+ [publication materials](https://clydesarchive.framer.website/#designs)
 
 ## Education and certifications
 
 - **MS Information Systems**, UP Open University (expected 2028): Information Security, Enterprise Architecture, Predictive Modeling
-- **BS Computer Science, Cum Laude**, Bicol University (2025): DOST-JLSS Scholar
-- **Industrial AI Summer School**, VIVES University, Belgium (2024)
-- [**CS50's Introduction to Cybersecurity**](https://cs50.harvard.edu/certificates/035c10ed-3a6d-497e-9de9-0b1e884a9727), Harvard (2026)
-- **Google Professional Certificates** (2026): [AI](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [Cybersecurity](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [Data Analytics](https://www.linkedin.com/in/clydejustinenate/details/certifications/)
-- [**Civil Service Professional**](https://www.linkedin.com/in/clydejustinenate/details/certifications/) (2025)
-
-[All certifications on LinkedIn](https://www.linkedin.com/in/clydejustinenate/details/certifications/)
-
-<details>
-<summary><b>Talks and service highlights</b></summary>
-
-<br>
-
-- **AI and responsible use:** MagCAISA Smarter Administration Summit, SAIL-UP Webinar
-- **Privacy and tech careers:** Bytecamp V, BuildLabs Snap-In
-- **Workshops and scholarship guidance:** Git up and Go (GitHub), The JLSS Advantage
-- **Judging and mentoring:** STI College Fair and Symposium judge, final project panelist (15+ projects), Ateneo de Naga TACTICS hackathon faculty companion
-
-</details>
-
-<details>
-<summary><b>Design work</b></summary>
-
-<br>
-
-200+ publication materials for campus tech events. See the [portfolio](https://clydesarchive.framer.website/#designs).
-
-</details>
+- **BS Computer Science, Cum Laude**, Bicol University (2025), DOST-JLSS Scholar
+- **Certifications:** [CS50 Cybersecurity](https://cs50.harvard.edu/certificates/035c10ed-3a6d-497e-9de9-0b1e884a9727) (Harvard), Google [AI](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [Cybersecurity](https://www.linkedin.com/in/clydejustinenate/details/certifications/) and [Data Analytics](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [Civil Service Professional](https://www.linkedin.com/in/clydejustinenate/details/certifications/), [more](https://www.linkedin.com/in/clydejustinenate/details/certifications/)
