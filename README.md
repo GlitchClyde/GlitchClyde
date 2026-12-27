@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  I build at the intersection of <strong>data, security, and systems</strong>, and I teach and speak on AI, privacy, and tech careers.<br>
+  I build at the intersection of <strong>data, security, and systems</strong>, and I teach and speak on AI Ethics, Privacy, and tech careers.<br>
   Open to <a href="mailto:clydeernate@gmail.com?subject=Research%20or%20code%20consultation">research and code-structure consultations</a>.
 </p>
 
