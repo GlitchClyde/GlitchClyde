@@ -12,7 +12,7 @@
 
 <p align="center">
   I build at the intersection of <strong>data, security, and systems</strong>, and I teach and speak on AI Ethics, Privacy, and tech careers.<br>
-  Open to research and code-structure consultations and collaborations</a>.
+  Open to research and code-structure consultations and collaborations.
 </p>
 
 <p align="center">
